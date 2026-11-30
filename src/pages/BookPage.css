@@ -30,11 +30,15 @@
 
 @media (max-width: 768px) {
   .books-page {
-    padding: 20px 15px;
+    padding: 20px 10px;
   }
 
   .books-page__grid {
     grid-template-columns: 1fr;
     justify-items: center;
+  }
+
+  .books-page__header h1 {
+    font-size: 36px;
   }
 }
