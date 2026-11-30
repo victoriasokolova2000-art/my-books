@@ -86,9 +86,10 @@
 @media (max-width: 768px) {
   .book-detail_content {
     grid-template-columns: 1fr; 
+    padding: 15px;
   }
   .book-detail__cover {
-    max-width: 300px;
+    max-width: 250px;
     margin: 0 auto; 
   }
 }

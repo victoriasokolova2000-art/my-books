@@ -25,3 +25,15 @@
   color: #eee0cb;
   border-bottom: 2px solid #eee0cb;
 }
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 10px;
+  }
+
+  .navbar__link {
+    font-size: 16px;
+  }
+}
