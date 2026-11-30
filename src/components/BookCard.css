@@ -104,3 +104,15 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+@media (max-width: 768px) {
+  .book-card {
+    max-width: 320px;
+    width: 100%;
+  }
+
+  .book-card__cover {
+    aspect-ratio: auto;
+    height: 380px;
+  }
+}
